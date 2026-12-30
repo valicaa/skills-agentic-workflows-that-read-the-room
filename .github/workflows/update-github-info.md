@@ -17,7 +17,6 @@ network:
   allowed:
     - github.com
     - github.blog
-    - awesome-copilot.github.com
 tools:
   edit:
   web-fetch:
@@ -39,9 +38,6 @@ Read `notes/mona-notes.md` before making changes.
 Use these sources:
 - GitHub Blog: https://github.blog/latest/
 - GitHub Changelog: https://github.blog/changelog/
-- Awesome Copilot workflows: https://awesome-copilot.github.com/workflows/
-
-Web fetch https://awesome-copilot.github.com/workflows/ for Awesome Copilot workflow updates.
 
 Update `site/content/github-info.md` with concise, practical updates for readers.
 Include source context whenever a change comes from the GitHub Blog or GitHub Changelog.
